@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Comparativa de Etiquetas Obsoletas vs. Modernas</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS propio -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header>
+    <div class="container py-3 d-flex align-items-center gap-3">
+        <img src="img/logo.png" alt="Logo de la Web Semántica" width="50" height="50">
+        <h1 class="m-0">Tabla Comparativa de Etiquetas Obsoletas vs. Modernas</h1>
+    </div>
+
+    <!-- NAVBAR RESPONSIVE -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="ltiempo.html">Línea de Tiempo (Versiones)</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="etiquetas.html">Comparativa de Etiquetas</a></li>
+                    <li class="nav-item"><a class="nav-link" href="ventajas.html">Ventajas de HTML5</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Formulario de Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main class="container my-4">
+
+    <section>
+        <h2>El Cambio de Presentación a Semántica</h2>
+
+        <article class="mb-3">
+            <h3>Fin de las etiquetas de presentación</h3>
+            <p>HTML5 impulsó la separación de responsabilidades: HTML para la estructura (semántica) y CSS para la presentación (estilo). Esto hizo obsoletas muchas etiquetas que solo se usaban para dar formato.</p>
+        </article>
+
+        <div class="table-responsive">
+            <table class="table table-bordered">
+                <caption>Etiquetas de Presentación Desaconsejadas y sus Equivalentes Modernos</caption>
+                <thead class="table-dark">
+                    <tr>
+                        <th>Etiqueta Obsoleta (Pre-HTML5)</th>
+                        <th>Propósito Original</th>
+                        <th>Equivalente Moderno (HTML5 o CSS)</th>
+                        <th>Razón del Cambio</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><code>&lt;font&gt;</code></td>
+                        <td>Definir el tipo, tamaño y color de la fuente.</td>
+                        <td>CSS: <code>font-family</code>, <code>font-size</code>, <code>color</code>.</td>
+                        <td>El estilo debe manejarse completamente con CSS.</td>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;center&gt;</code></td>
+                        <td>Centrar bloques de contenido.</td>
+                        <td>CSS: <code>text-align: center;</code> o Flexbox/Grid.</td>
+                        <td>Es una etiqueta puramente de presentación.</td>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;strike&gt;</code></td>
+                        <td>Texto tachado.</td>
+                        <td><code>&lt;del&gt;</code> o <code>&lt;s&gt;</code></td>
+                        <td>Se prefiere <code>&lt;del&gt;</code> por su semántica de "contenido eliminado".</td>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;frame&gt;</code> / <code>&lt;frameset&gt;</code></td>
+                        <td>Dividir la ventana del navegador en marcos.</td>
+                        <td><code>&lt;iframe&gt;</code> o diseño basado en CSS (Grid/Flexbox).</td>
+                        <td>Problemas de accesibilidad, SEO y usabilidad.</td>
+                    </tr>
+                    <tr>
+                        <td><code>&lt;big&gt;</code></td>
+                        <td>Aumentar el tamaño de la fuente.</td>
+                        <td>CSS: <code>font-size</code>.</td>
+                        <td>El estilo es responsabilidad de CSS.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="bg-dark text-white text-center py-3">
+    <p class="m-0">Un sitio web bien estructurado utiliza semántica moderna.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
